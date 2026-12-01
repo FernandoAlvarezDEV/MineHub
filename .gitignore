@@ -1,0 +1,8 @@
+# Lista blanca: solo se sube el codigo. Todo lo demas (exe, copias de seguridad,
+# notas, ajustes, tokens de Spotify, codigo de terceros) se queda en tu PC.
+*
+!.gitignore
+!README.md
+!build.ps1
+!MineHub.ico
+!*.cs
